@@ -35,23 +35,20 @@ Currently building NexCart — a production-grade e-commerce platform.
 <h1>NexCart e-commercal platform</h1>
  <h3>User Pages</h3>
 <a class="box" href="https://nex-cart-vert.vercel.app/">
-        <img class="pages" height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783671705/nbdsbemjcwbtht1m9nsu.png" alt="Home Page"/>
-        <img class="pages" height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/k9zbg6jrfu7ovqjz3ge8.png" alt="Product page"/>
-        <img class="pages" height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/mlrhigo4ihlijagdqchq.png" alt="User page"/>
+        <img class="pages" height="150" width="250" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783671705/nbdsbemjcwbtht1m9nsu.png" alt="Home Page"/>
+        <img class="pages" height="150" width="250" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/k9zbg6jrfu7ovqjz3ge8.png" alt="Product page"/>
+        <img class="pages" height="150" width="250" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/mlrhigo4ihlijagdqchq.png" alt="User page"/>
     </a>
 
 <h3>Seller Dashboard</h3>
  <a href="https://nex-cart-vert.vercel.app/">
-        <img height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/m99fw388kwgy30z0y0yb.png" alt="Seller Dashboard"/>
-        <img height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/hzrzjacibki7eawuxtvn.png" alt="Products Page"/>
+        <img height="150" width="250" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/m99fw388kwgy30z0y0yb.png" alt="Seller Dashboard"/>
+        <img height="150" width="250" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/hzrzjacibki7eawuxtvn.png" alt="Products Page"/>
     </a>
 <h3>Admin Dashboard</h3>
 
   <a href="https://nex-cart-vert.vercel.app/">
-        <img height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/zzblhhpruojvfdhvab7n.png" alt="Admin Dashboard"/>
-        <img height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672004/aegsfaxiins3gkalnpbm.png" alt="Categoires Page"/>
-        <img height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672004/xmffut4cidvihv0jxgq1.png" alt="Thumbnails Page"/>
-        <img height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672004/uph3zeh2wfeok4cuvcgi.png" alt="Order Page"/>
-        <img height="200" width="300" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672005/hs0hu0qjy8cblbu92s7g.png" alt="Customer Page"/>
-        img
+        <img height="150" width="250" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672003/zzblhhpruojvfdhvab7n.png" alt="Admin Dashboard"/>
+        <img height="150" width="250" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672004/xmffut4cidvihv0jxgq1.png" alt="Thumbnails Page"/>
+        <img height="150" width="250" src="https://res.cloudinary.com/dnrifzem4/image/upload/v1783672005/hs0hu0qjy8cblbu92s7g.png" alt="Customer Page"/>
     </a>
