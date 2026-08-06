@@ -8,7 +8,7 @@ Full Stack MERN Developer
 
 I build scalable web applications using React, Node.js, TypeScript, MongoDB, Redis, and Microservices.
 
-Currently building NexCart — a production-grade e-commerce platform.
+Currently building OfficeFlow is a real-time collaboration platform.
 </p>
 
 - 🔭 I’m currently working on Real Time collaboration platform
