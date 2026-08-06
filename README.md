@@ -11,7 +11,7 @@ I build scalable web applications using React, Node.js, TypeScript, MongoDB, Red
 Currently building NexCart — a production-grade e-commerce platform.
 </p>
 
-- 🔭 I’m currently working on [Nex Cart](https://nex-cart-vert.vercel.app/)
+- 🔭 I’m currently working on Real Time collaboration platform
 
 - 🌱 I’m currently learning **Nest js**
 
